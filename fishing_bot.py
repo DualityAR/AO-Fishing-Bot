@@ -1,12 +1,3 @@
-"""
-Arcane Odyssey Fishing Bot - Recover Manager Edition
-Author: [Your Name]
-GitHub: [Your GitHub URL]
-Description: Computer vision + OCR automation tool for fishing
-             in Roblox: Arcane Odyssey. Works alongside a SikuliX
-             macro for precise in-game actions.
-"""
-
 # ============================================================
 # IMPORTS
 # ============================================================
